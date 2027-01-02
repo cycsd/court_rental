@@ -1,0 +1,3766 @@
+{
+  "venueName": "百齡河濱公園(社子岸)",
+  "venueUrl": "https://vbs.sports.gov.taipei/venues/1036?sports=%E7%B6%B2%E7%90%83",
+  "checkedAt": "2027-01-03T04:23:47.297+08:00",
+  "timezone": "Asia/Taipei",
+  "dateRange": {
+    "startDate": "2027-01-03",
+    "endDate": "2027-01-09",
+    "days": [
+      "2027-01-03",
+      "2027-01-04",
+      "2027-01-05",
+      "2027-01-06",
+      "2027-01-07",
+      "2027-01-08",
+      "2027-01-09"
+    ]
+  },
+  "courts": [
+    "網球場5",
+    "網球場6",
+    "網球場7"
+  ],
+  "totalSlots": 294,
+  "rentedSlots": 177,
+  "slots": [
+    {
+      "date": "2027-01-03",
+      "court": "網球場5",
+      "time": "08:00",
+      "rawStatus": "認養日",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場5",
+      "time": "09:00",
+      "rawStatus": "認養日",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場5",
+      "time": "10:00",
+      "rawStatus": "認養日",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場5",
+      "time": "11:00",
+      "rawStatus": "認養日",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場5",
+      "time": "12:00",
+      "rawStatus": "認養日",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場5",
+      "time": "13:00",
+      "rawStatus": "認養日",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場5",
+      "time": "14:00",
+      "rawStatus": "認養日",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場5",
+      "time": "15:00",
+      "rawStatus": "認養日",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場5",
+      "time": "16:00",
+      "rawStatus": "認養日",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場5",
+      "time": "17:00",
+      "rawStatus": "認養日",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場5",
+      "time": "18:00",
+      "rawStatus": "x網球",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場5",
+      "time": "19:00",
+      "rawStatus": "x網球",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場5",
+      "time": "20:00",
+      "rawStatus": "X網球",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場5",
+      "time": "21:00",
+      "rawStatus": "網球小班",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場5",
+      "time": "08:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場5",
+      "time": "09:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場5",
+      "time": "10:00",
+      "rawStatus": "Xi",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場5",
+      "time": "11:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場5",
+      "time": "12:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場5",
+      "time": "13:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場5",
+      "time": "14:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場5",
+      "time": "15:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場5",
+      "time": "16:00",
+      "rawStatus": "xx",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場5",
+      "time": "17:00",
+      "rawStatus": "TGI 網球社",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場5",
+      "time": "18:00",
+      "rawStatus": "TGI 網球社",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場5",
+      "time": "19:00",
+      "rawStatus": "x網球",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場5",
+      "time": "20:00",
+      "rawStatus": "歡樂網球",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場5",
+      "time": "21:00",
+      "rawStatus": "x網球",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場5",
+      "time": "08:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場5",
+      "time": "09:00",
+      "rawStatus": "Xi",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場5",
+      "time": "10:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場5",
+      "time": "11:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場5",
+      "time": "12:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場5",
+      "time": "13:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場5",
+      "time": "14:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場5",
+      "time": "15:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場5",
+      "time": "16:00",
+      "rawStatus": "xx",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場5",
+      "time": "17:00",
+      "rawStatus": "XX",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場5",
+      "time": "18:00",
+      "rawStatus": "x網球",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場5",
+      "time": "19:00",
+      "rawStatus": "x網球",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場5",
+      "time": "20:00",
+      "rawStatus": "ASRockRack",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場5",
+      "time": "21:00",
+      "rawStatus": "絲",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場5",
+      "time": "08:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場5",
+      "time": "09:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場5",
+      "time": "10:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場5",
+      "time": "11:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場5",
+      "time": "12:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場5",
+      "time": "13:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場5",
+      "time": "14:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場5",
+      "time": "15:00",
+      "rawStatus": "xi",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場5",
+      "time": "16:00",
+      "rawStatus": "xx",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場5",
+      "time": "17:00",
+      "rawStatus": "X網球",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場5",
+      "time": "18:00",
+      "rawStatus": "X網球",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場5",
+      "time": "19:00",
+      "rawStatus": "歡樂網球",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場5",
+      "time": "20:00",
+      "rawStatus": "x網球",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場5",
+      "time": "21:00",
+      "rawStatus": "x網球",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場5",
+      "time": "08:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場5",
+      "time": "09:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場5",
+      "time": "10:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場5",
+      "time": "11:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場5",
+      "time": "12:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場5",
+      "time": "13:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場5",
+      "time": "14:00",
+      "rawStatus": "Xi",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場5",
+      "time": "15:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場5",
+      "time": "16:00",
+      "rawStatus": "xx",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場5",
+      "time": "17:00",
+      "rawStatus": "X網球",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場5",
+      "time": "18:00",
+      "rawStatus": "x網球",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場5",
+      "time": "19:00",
+      "rawStatus": "x網球",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場5",
+      "time": "20:00",
+      "rawStatus": "ASRockRack",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場5",
+      "time": "21:00",
+      "rawStatus": "自主網球練習",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場5",
+      "time": "08:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場5",
+      "time": "09:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場5",
+      "time": "10:00",
+      "rawStatus": "Trender tennis",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場5",
+      "time": "11:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場5",
+      "time": "12:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場5",
+      "time": "13:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場5",
+      "time": "14:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場5",
+      "time": "15:00",
+      "rawStatus": "Xi",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場5",
+      "time": "16:00",
+      "rawStatus": "xx",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場5",
+      "time": "17:00",
+      "rawStatus": "XX",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場5",
+      "time": "18:00",
+      "rawStatus": "x網球",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場5",
+      "time": "19:00",
+      "rawStatus": "自律",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場5",
+      "time": "20:00",
+      "rawStatus": "自律網球",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場5",
+      "time": "21:00",
+      "rawStatus": "x網球",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場5",
+      "time": "08:00",
+      "rawStatus": "ASR-Jay",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場5",
+      "time": "09:00",
+      "rawStatus": "xx",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場5",
+      "time": "10:00",
+      "rawStatus": "xx",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場5",
+      "time": "11:00",
+      "rawStatus": "ASR-Jay",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場5",
+      "time": "12:00",
+      "rawStatus": "子彈",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場5",
+      "time": "13:00",
+      "rawStatus": "子彈",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場5",
+      "time": "14:00",
+      "rawStatus": "FH網球",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場5",
+      "time": "15:00",
+      "rawStatus": "FH網球",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場5",
+      "time": "16:00",
+      "rawStatus": "XX",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場5",
+      "time": "17:00",
+      "rawStatus": "XX",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場5",
+      "time": "18:00",
+      "rawStatus": "x網球",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場5",
+      "time": "19:00",
+      "rawStatus": "x網球",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場5",
+      "time": "20:00",
+      "rawStatus": "SJ_任",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場5",
+      "time": "21:00",
+      "rawStatus": "SJ_任",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場6",
+      "time": "08:00",
+      "rawStatus": "認養日",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場6",
+      "time": "09:00",
+      "rawStatus": "認養日",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場6",
+      "time": "10:00",
+      "rawStatus": "認養日",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場6",
+      "time": "11:00",
+      "rawStatus": "認養日",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場6",
+      "time": "12:00",
+      "rawStatus": "認養日",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場6",
+      "time": "13:00",
+      "rawStatus": "認養日",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場6",
+      "time": "14:00",
+      "rawStatus": "認養日",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場6",
+      "time": "15:00",
+      "rawStatus": "認養日",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場6",
+      "time": "16:00",
+      "rawStatus": "認養日",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場6",
+      "time": "17:00",
+      "rawStatus": "認養日",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場6",
+      "time": "18:00",
+      "rawStatus": "Xp 訓練",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場6",
+      "time": "19:00",
+      "rawStatus": "Xp 訓練",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場6",
+      "time": "20:00",
+      "rawStatus": "黑皮網球",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場6",
+      "time": "21:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場6",
+      "time": "08:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場6",
+      "time": "09:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場6",
+      "time": "10:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場6",
+      "time": "11:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場6",
+      "time": "12:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場6",
+      "time": "13:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場6",
+      "time": "14:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場6",
+      "time": "15:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場6",
+      "time": "16:00",
+      "rawStatus": "x",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場6",
+      "time": "17:00",
+      "rawStatus": "TGI網球社",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場6",
+      "time": "18:00",
+      "rawStatus": "TGI網球社",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場6",
+      "time": "19:00",
+      "rawStatus": "TL-小江",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場6",
+      "time": "20:00",
+      "rawStatus": "Xp 訓練",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場6",
+      "time": "21:00",
+      "rawStatus": "TL-Emily(Ren)",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場6",
+      "time": "08:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場6",
+      "time": "09:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場6",
+      "time": "10:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場6",
+      "time": "11:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場6",
+      "time": "12:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場6",
+      "time": "13:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場6",
+      "time": "14:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場6",
+      "time": "15:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場6",
+      "time": "16:00",
+      "rawStatus": "x",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場6",
+      "time": "17:00",
+      "rawStatus": "Xplus",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場6",
+      "time": "18:00",
+      "rawStatus": "TL-玟瑄",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場6",
+      "time": "19:00",
+      "rawStatus": "TL-Jason品帆",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場6",
+      "time": "20:00",
+      "rawStatus": "breakpoint 網球教學",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場6",
+      "time": "21:00",
+      "rawStatus": "ASRock網球社",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場6",
+      "time": "08:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場6",
+      "time": "09:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場6",
+      "time": "10:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場6",
+      "time": "11:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場6",
+      "time": "12:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場6",
+      "time": "13:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場6",
+      "time": "14:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場6",
+      "time": "15:00",
+      "rawStatus": "ADT",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場6",
+      "time": "16:00",
+      "rawStatus": "x",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場6",
+      "time": "17:00",
+      "rawStatus": "TL-童叔叔",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場6",
+      "time": "18:00",
+      "rawStatus": "xx",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場6",
+      "time": "19:00",
+      "rawStatus": "TL-Lucas媽媽",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場6",
+      "time": "20:00",
+      "rawStatus": "breakpoint 網球教學",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場6",
+      "time": "21:00",
+      "rawStatus": "ASRock網球社",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場6",
+      "time": "08:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場6",
+      "time": "09:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場6",
+      "time": "10:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場6",
+      "time": "11:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場6",
+      "time": "12:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場6",
+      "time": "13:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場6",
+      "time": "14:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場6",
+      "time": "15:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場6",
+      "time": "16:00",
+      "rawStatus": "x",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場6",
+      "time": "17:00",
+      "rawStatus": "Xp",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場6",
+      "time": "18:00",
+      "rawStatus": "TL-玟瑄",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場6",
+      "time": "19:00",
+      "rawStatus": "Xplus",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場6",
+      "time": "20:00",
+      "rawStatus": "As tennis",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場6",
+      "time": "21:00",
+      "rawStatus": "TL-小江",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場6",
+      "time": "08:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場6",
+      "time": "09:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場6",
+      "time": "10:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場6",
+      "time": "11:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場6",
+      "time": "12:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場6",
+      "time": "13:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場6",
+      "time": "14:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場6",
+      "time": "15:00",
+      "rawStatus": "Xx",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場6",
+      "time": "16:00",
+      "rawStatus": "x",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場6",
+      "time": "17:00",
+      "rawStatus": "Xp",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場6",
+      "time": "18:00",
+      "rawStatus": "TL-智媛",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場6",
+      "time": "19:00",
+      "rawStatus": "興興網球練習",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場6",
+      "time": "20:00",
+      "rawStatus": "TL-智媛",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場6",
+      "time": "21:00",
+      "rawStatus": "TL-傑任",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場6",
+      "time": "08:00",
+      "rawStatus": "ASR-Jay",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場6",
+      "time": "09:00",
+      "rawStatus": "TL-智媛",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場6",
+      "time": "10:00",
+      "rawStatus": "TL-智媛",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場6",
+      "time": "11:00",
+      "rawStatus": "ASR-Jay",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場6",
+      "time": "12:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場6",
+      "time": "13:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場6",
+      "time": "14:00",
+      "rawStatus": "TL-甜在心",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場6",
+      "time": "15:00",
+      "rawStatus": "TL-曜",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場6",
+      "time": "16:00",
+      "rawStatus": "TL-童叔叔",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場6",
+      "time": "17:00",
+      "rawStatus": "breakpoint 網球教學",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場6",
+      "time": "18:00",
+      "rawStatus": "Xplus",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場6",
+      "time": "19:00",
+      "rawStatus": "Xplus",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場6",
+      "time": "20:00",
+      "rawStatus": "Xplus",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場6",
+      "time": "21:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場7",
+      "time": "08:00",
+      "rawStatus": "認養日",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場7",
+      "time": "09:00",
+      "rawStatus": "認養日",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場7",
+      "time": "10:00",
+      "rawStatus": "認養日",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場7",
+      "time": "11:00",
+      "rawStatus": "認養日",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場7",
+      "time": "12:00",
+      "rawStatus": "認養日",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場7",
+      "time": "13:00",
+      "rawStatus": "認養日",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場7",
+      "time": "14:00",
+      "rawStatus": "認養日",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場7",
+      "time": "15:00",
+      "rawStatus": "認養日",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場7",
+      "time": "16:00",
+      "rawStatus": "認養日",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場7",
+      "time": "17:00",
+      "rawStatus": "認養日",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場7",
+      "time": "18:00",
+      "rawStatus": "xx",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場7",
+      "time": "19:00",
+      "rawStatus": "xx",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場7",
+      "time": "20:00",
+      "rawStatus": "xx",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-03",
+      "court": "網球場7",
+      "time": "21:00",
+      "rawStatus": "xx",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場7",
+      "time": "08:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場7",
+      "time": "09:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場7",
+      "time": "10:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場7",
+      "time": "11:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場7",
+      "time": "12:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場7",
+      "time": "13:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場7",
+      "time": "14:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場7",
+      "time": "15:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場7",
+      "time": "16:00",
+      "rawStatus": "ASR-Jay",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場7",
+      "time": "17:00",
+      "rawStatus": "網球練習",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場7",
+      "time": "18:00",
+      "rawStatus": "TGI網球社",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場7",
+      "time": "19:00",
+      "rawStatus": "xx",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場7",
+      "time": "20:00",
+      "rawStatus": "網球冒險村",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-04",
+      "court": "網球場7",
+      "time": "21:00",
+      "rawStatus": "xx",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場7",
+      "time": "08:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場7",
+      "time": "09:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場7",
+      "time": "10:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場7",
+      "time": "11:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場7",
+      "time": "12:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場7",
+      "time": "13:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場7",
+      "time": "14:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場7",
+      "time": "15:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場7",
+      "time": "16:00",
+      "rawStatus": "ASR-Jay",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場7",
+      "time": "17:00",
+      "rawStatus": "TL瑜",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場7",
+      "time": "18:00",
+      "rawStatus": "xx",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場7",
+      "time": "19:00",
+      "rawStatus": "TL-禹涵",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場7",
+      "time": "20:00",
+      "rawStatus": "TL-Lucas媽媽",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-05",
+      "court": "網球場7",
+      "time": "21:00",
+      "rawStatus": "TL-姨丈",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場7",
+      "time": "08:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場7",
+      "time": "09:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場7",
+      "time": "10:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場7",
+      "time": "11:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場7",
+      "time": "12:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場7",
+      "time": "13:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場7",
+      "time": "14:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場7",
+      "time": "15:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場7",
+      "time": "16:00",
+      "rawStatus": "ASR-Jay",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場7",
+      "time": "17:00",
+      "rawStatus": "TL-甜在心4",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場7",
+      "time": "18:00",
+      "rawStatus": "TL-爸爸",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場7",
+      "time": "19:00",
+      "rawStatus": "xx",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場7",
+      "time": "20:00",
+      "rawStatus": "TL-甜在心7",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-06",
+      "court": "網球場7",
+      "time": "21:00",
+      "rawStatus": "TL-甜在心8",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場7",
+      "time": "08:00",
+      "rawStatus": "吳",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場7",
+      "time": "09:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場7",
+      "time": "10:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場7",
+      "time": "11:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場7",
+      "time": "12:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場7",
+      "time": "13:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場7",
+      "time": "14:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場7",
+      "time": "15:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場7",
+      "time": "16:00",
+      "rawStatus": "ASR-Jay",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場7",
+      "time": "17:00",
+      "rawStatus": "TL-甜在心3",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場7",
+      "time": "18:00",
+      "rawStatus": "TL-甜在心4",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場7",
+      "time": "19:00",
+      "rawStatus": "TL-甜在心6",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場7",
+      "time": "20:00",
+      "rawStatus": "TQ.1網住幸福",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-07",
+      "court": "網球場7",
+      "time": "21:00",
+      "rawStatus": "breakpoint 網球教學",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場7",
+      "time": "08:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場7",
+      "time": "09:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場7",
+      "time": "10:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場7",
+      "time": "11:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場7",
+      "time": "12:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場7",
+      "time": "13:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場7",
+      "time": "14:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場7",
+      "time": "15:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場7",
+      "time": "16:00",
+      "rawStatus": "ASR-Jay",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場7",
+      "time": "17:00",
+      "rawStatus": "xx",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場7",
+      "time": "18:00",
+      "rawStatus": "xx",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場7",
+      "time": "19:00",
+      "rawStatus": "開心網球隊",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場7",
+      "time": "20:00",
+      "rawStatus": "親子網球練習",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-08",
+      "court": "網球場7",
+      "time": "21:00",
+      "rawStatus": "xx",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場7",
+      "time": "08:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場7",
+      "time": "09:00",
+      "rawStatus": "TL-Irene",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場7",
+      "time": "10:00",
+      "rawStatus": "TL-Irene",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場7",
+      "time": "11:00",
+      "rawStatus": "JV網球",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場7",
+      "time": "12:00",
+      "rawStatus": "已過期停止租借",
+      "isRented": false
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場7",
+      "time": "13:00",
+      "rawStatus": "饒",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場7",
+      "time": "14:00",
+      "rawStatus": "TL-Ariel",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場7",
+      "time": "15:00",
+      "rawStatus": "Ou",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場7",
+      "time": "16:00",
+      "rawStatus": "breakpoint 網球教學",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場7",
+      "time": "17:00",
+      "rawStatus": "breakpoint 網球教學",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場7",
+      "time": "18:00",
+      "rawStatus": "TL-Aaron",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場7",
+      "time": "19:00",
+      "rawStatus": "xx",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場7",
+      "time": "20:00",
+      "rawStatus": "xx",
+      "isRented": true
+    },
+    {
+      "date": "2027-01-09",
+      "court": "網球場7",
+      "time": "21:00",
+      "rawStatus": "xx",
+      "isRented": true
+    }
+  ],
+  "timeSummary": [
+    {
+      "time": "08:00",
+      "date": "2027-01-03",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "局部多雲",
+      "temperatureC": 12.4,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "09:00",
+      "date": "2027-01-03",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "局部多雲",
+      "temperatureC": 14.3,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "10:00",
+      "date": "2027-01-03",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "局部多雲",
+      "temperatureC": 15.5,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "11:00",
+      "date": "2027-01-03",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "局部多雲",
+      "temperatureC": 16.6,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "12:00",
+      "date": "2027-01-03",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "局部多雲",
+      "temperatureC": 17,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "13:00",
+      "date": "2027-01-03",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "局部多雲",
+      "temperatureC": 17.1,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "14:00",
+      "date": "2027-01-03",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "大致晴",
+      "temperatureC": 16.7,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "15:00",
+      "date": "2027-01-03",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "大致晴",
+      "temperatureC": 16.1,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "16:00",
+      "date": "2027-01-03",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "大致晴",
+      "temperatureC": 15.2,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "17:00",
+      "date": "2027-01-03",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "晴朗",
+      "temperatureC": 14,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "18:00",
+      "date": "2027-01-03",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "晴朗",
+      "temperatureC": 12.4,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "19:00",
+      "date": "2027-01-03",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "晴朗",
+      "temperatureC": 12,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "20:00",
+      "date": "2027-01-03",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "晴朗",
+      "temperatureC": 11.7,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "21:00",
+      "date": "2027-01-03",
+      "availableCourts": [
+        "網球場6"
+      ],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 1,
+      "weatherText": "晴朗",
+      "temperatureC": 11.7,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "08:00",
+      "date": "2027-01-04",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "晴朗",
+      "temperatureC": 15.8,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "09:00",
+      "date": "2027-01-04",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "大致晴",
+      "temperatureC": 18.1,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "10:00",
+      "date": "2027-01-04",
+      "availableCourts": [
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [
+        "網球場5"
+      ],
+      "total": 3,
+      "available": 2,
+      "weatherText": "局部多雲",
+      "temperatureC": 19.6,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "11:00",
+      "date": "2027-01-04",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "局部多雲",
+      "temperatureC": 20.4,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "12:00",
+      "date": "2027-01-04",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "局部多雲",
+      "temperatureC": 20.8,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "13:00",
+      "date": "2027-01-04",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "局部多雲",
+      "temperatureC": 21.1,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "14:00",
+      "date": "2027-01-04",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "局部多雲",
+      "temperatureC": 21.3,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "15:00",
+      "date": "2027-01-04",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "大致晴",
+      "temperatureC": 20.1,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "16:00",
+      "date": "2027-01-04",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "局部多雲",
+      "temperatureC": 19.3,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "17:00",
+      "date": "2027-01-04",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "大致晴",
+      "temperatureC": 18,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "18:00",
+      "date": "2027-01-04",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "大致晴",
+      "temperatureC": 16.4,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "19:00",
+      "date": "2027-01-04",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "大致晴",
+      "temperatureC": 15.8,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "20:00",
+      "date": "2027-01-04",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "陰",
+      "temperatureC": 15.7,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "21:00",
+      "date": "2027-01-04",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "陰",
+      "temperatureC": 16.2,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "08:00",
+      "date": "2027-01-05",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "陰",
+      "temperatureC": 15.5,
+      "precipitationMm": 0,
+      "wetScore": 0.06359285333333334,
+      "isWetted": false
+    },
+    {
+      "time": "09:00",
+      "date": "2027-01-05",
+      "availableCourts": [
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [
+        "網球場5"
+      ],
+      "total": 3,
+      "available": 2,
+      "weatherText": "陰",
+      "temperatureC": 15.9,
+      "precipitationMm": 0,
+      "wetScore": 0.05850542506666667,
+      "isWetted": false
+    },
+    {
+      "time": "10:00",
+      "date": "2027-01-05",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "陰",
+      "temperatureC": 16.5,
+      "precipitationMm": 0,
+      "wetScore": 0.05353246393600001,
+      "isWetted": false
+    },
+    {
+      "time": "11:00",
+      "date": "2027-01-05",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "局部多雲",
+      "temperatureC": 16.6,
+      "precipitationMm": 0,
+      "wetScore": 0.04892867203750401,
+      "isWetted": false
+    },
+    {
+      "time": "12:00",
+      "date": "2027-01-05",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "陰",
+      "temperatureC": 17.3,
+      "precipitationMm": 0,
+      "wetScore": 0.04437830553801614,
+      "isWetted": false
+    },
+    {
+      "time": "13:00",
+      "date": "2027-01-05",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "陰",
+      "temperatureC": 17.5,
+      "precipitationMm": 0,
+      "wetScore": 0.04016236651190461,
+      "isWetted": false
+    },
+    {
+      "time": "14:00",
+      "date": "2027-01-05",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "陰",
+      "temperatureC": 17.1,
+      "precipitationMm": 0,
+      "wetScore": 0.03650759115932129,
+      "isWetted": false
+    },
+    {
+      "time": "15:00",
+      "date": "2027-01-05",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "雨",
+      "temperatureC": 16.4,
+      "precipitationMm": 0.1,
+      "wetScore": 0.11510762016860497,
+      "isWetted": false
+    },
+    {
+      "time": "16:00",
+      "date": "2027-01-05",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "陰",
+      "temperatureC": 16,
+      "precipitationMm": 0,
+      "wetScore": 0.10589901055511658,
+      "isWetted": false
+    },
+    {
+      "time": "17:00",
+      "date": "2027-01-05",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "陰",
+      "temperatureC": 15.3,
+      "precipitationMm": 0,
+      "wetScore": 0.09742708971070725,
+      "isWetted": false
+    },
+    {
+      "time": "18:00",
+      "date": "2027-01-05",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "陰",
+      "temperatureC": 15,
+      "precipitationMm": 0,
+      "wetScore": 0.08963292253385068,
+      "isWetted": false
+    },
+    {
+      "time": "19:00",
+      "date": "2027-01-05",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "雨",
+      "temperatureC": 14.8,
+      "precipitationMm": 0.2,
+      "wetScore": 0.19579562206447595,
+      "isWetted": false
+    },
+    {
+      "time": "20:00",
+      "date": "2027-01-05",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "陰",
+      "temperatureC": 14.7,
+      "precipitationMm": 0,
+      "wetScore": 0.18013197229931788,
+      "isWetted": false
+    },
+    {
+      "time": "21:00",
+      "date": "2027-01-05",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "陰",
+      "temperatureC": 15.1,
+      "precipitationMm": 0,
+      "wetScore": 0.16572141451537245,
+      "isWetted": false
+    },
+    {
+      "time": "08:00",
+      "date": "2027-01-06",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "毛毛雨",
+      "temperatureC": 13.6,
+      "precipitationMm": 0,
+      "wetScore": 0.8920324417536002,
+      "isWetted": true
+    },
+    {
+      "time": "09:00",
+      "date": "2027-01-06",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "毛毛雨",
+      "temperatureC": 14,
+      "precipitationMm": 0.4,
+      "wetScore": 0.9973365130799788,
+      "isWetted": true
+    },
+    {
+      "time": "10:00",
+      "date": "2027-01-06",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "毛毛雨",
+      "temperatureC": 14.1,
+      "precipitationMm": 0.35,
+      "wetScore": 1.078382925366914,
+      "isWetted": true
+    },
+    {
+      "time": "11:00",
+      "date": "2027-01-06",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "毛毛雨",
+      "temperatureC": 14.1,
+      "precipitationMm": 0.3,
+      "wetScore": 1.1371122913375609,
+      "isWetted": true
+    },
+    {
+      "time": "12:00",
+      "date": "2027-01-06",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "陰",
+      "temperatureC": 14,
+      "precipitationMm": 0,
+      "wetScore": 1.046143308030556,
+      "isWetted": true
+    },
+    {
+      "time": "13:00",
+      "date": "2027-01-06",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "陰",
+      "temperatureC": 13.9,
+      "precipitationMm": 0,
+      "wetScore": 0.9624518433881115,
+      "isWetted": true
+    },
+    {
+      "time": "14:00",
+      "date": "2027-01-06",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "陰",
+      "temperatureC": 13.5,
+      "precipitationMm": 0,
+      "wetScore": 0.8854556959170626,
+      "isWetted": true
+    },
+    {
+      "time": "15:00",
+      "date": "2027-01-06",
+      "availableCourts": [
+        "網球場7"
+      ],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6"
+      ],
+      "total": 3,
+      "available": 1,
+      "weatherText": "陰",
+      "temperatureC": 13.4,
+      "precipitationMm": 0,
+      "wetScore": 0.8146192402436977,
+      "isWetted": true
+    },
+    {
+      "time": "16:00",
+      "date": "2027-01-06",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "陰",
+      "temperatureC": 13,
+      "precipitationMm": 0,
+      "wetScore": 0.7494497010242019,
+      "isWetted": true
+    },
+    {
+      "time": "17:00",
+      "date": "2027-01-06",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "陰",
+      "temperatureC": 12.7,
+      "precipitationMm": 0,
+      "wetScore": 0.6894937249422658,
+      "isWetted": true
+    },
+    {
+      "time": "18:00",
+      "date": "2027-01-06",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "陰",
+      "temperatureC": 12.7,
+      "precipitationMm": 0,
+      "wetScore": 0.6343342269468846,
+      "isWetted": true
+    },
+    {
+      "time": "19:00",
+      "date": "2027-01-06",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "陰",
+      "temperatureC": 12.8,
+      "precipitationMm": 0,
+      "wetScore": 0.5835874887911339,
+      "isWetted": true
+    },
+    {
+      "time": "20:00",
+      "date": "2027-01-06",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "陰",
+      "temperatureC": 12.6,
+      "precipitationMm": 0,
+      "wetScore": 0.5369004896878432,
+      "isWetted": true
+    },
+    {
+      "time": "21:00",
+      "date": "2027-01-06",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "陰",
+      "temperatureC": 12.9,
+      "precipitationMm": 0,
+      "wetScore": 0.4939484505128158,
+      "isWetted": true
+    },
+    {
+      "time": "08:00",
+      "date": "2027-01-07",
+      "availableCourts": [
+        "網球場5",
+        "網球場6"
+      ],
+      "unavailableCourts": [
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 2,
+      "weatherText": "陰",
+      "temperatureC": 10.5,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "09:00",
+      "date": "2027-01-07",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "陰",
+      "temperatureC": 10.7,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "10:00",
+      "date": "2027-01-07",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "陰",
+      "temperatureC": 10.8,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "11:00",
+      "date": "2027-01-07",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "陰",
+      "temperatureC": 10.9,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "12:00",
+      "date": "2027-01-07",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "陰",
+      "temperatureC": 11,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "13:00",
+      "date": "2027-01-07",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "陰",
+      "temperatureC": 11.2,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "14:00",
+      "date": "2027-01-07",
+      "availableCourts": [
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [
+        "網球場5"
+      ],
+      "total": 3,
+      "available": 2,
+      "weatherText": "陰",
+      "temperatureC": 10,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "15:00",
+      "date": "2027-01-07",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "陰",
+      "temperatureC": 10.9,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "16:00",
+      "date": "2027-01-07",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "陰",
+      "temperatureC": 10.4,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "17:00",
+      "date": "2027-01-07",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "陰",
+      "temperatureC": 10.1,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "18:00",
+      "date": "2027-01-07",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "陰",
+      "temperatureC": 10.1,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "19:00",
+      "date": "2027-01-07",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "陰",
+      "temperatureC": 10.3,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "20:00",
+      "date": "2027-01-07",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "陰",
+      "temperatureC": 9,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "21:00",
+      "date": "2027-01-07",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "陰",
+      "temperatureC": 10.4,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "08:00",
+      "date": "2027-01-08",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "大致晴",
+      "temperatureC": 11.1,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "09:00",
+      "date": "2027-01-08",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "大致晴",
+      "temperatureC": 12.8,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "10:00",
+      "date": "2027-01-08",
+      "availableCourts": [
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [
+        "網球場5"
+      ],
+      "total": 3,
+      "available": 2,
+      "weatherText": "局部多雲",
+      "temperatureC": 14.1,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "11:00",
+      "date": "2027-01-08",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "陰",
+      "temperatureC": 15,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "12:00",
+      "date": "2027-01-08",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "陰",
+      "temperatureC": 15.4,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "13:00",
+      "date": "2027-01-08",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "陰",
+      "temperatureC": 15.4,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "14:00",
+      "date": "2027-01-08",
+      "availableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [],
+      "total": 3,
+      "available": 3,
+      "weatherText": "陰",
+      "temperatureC": 14.8,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "15:00",
+      "date": "2027-01-08",
+      "availableCourts": [
+        "網球場7"
+      ],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6"
+      ],
+      "total": 3,
+      "available": 1,
+      "weatherText": "陰",
+      "temperatureC": 15.1,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "16:00",
+      "date": "2027-01-08",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "陰",
+      "temperatureC": 14.8,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "17:00",
+      "date": "2027-01-08",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "陰",
+      "temperatureC": 14.2,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "18:00",
+      "date": "2027-01-08",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "陰",
+      "temperatureC": 13.6,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "19:00",
+      "date": "2027-01-08",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "局部多雲",
+      "temperatureC": 13.1,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "20:00",
+      "date": "2027-01-08",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "局部多雲",
+      "temperatureC": 12.6,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "21:00",
+      "date": "2027-01-08",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "局部多雲",
+      "temperatureC": 12.7,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "08:00",
+      "date": "2027-01-09",
+      "availableCourts": [
+        "網球場7"
+      ],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6"
+      ],
+      "total": 3,
+      "available": 1,
+      "weatherText": "局部多雲",
+      "temperatureC": 15.5,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "09:00",
+      "date": "2027-01-09",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "局部多雲",
+      "temperatureC": 16.6,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "10:00",
+      "date": "2027-01-09",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "局部多雲",
+      "temperatureC": 17.8,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "11:00",
+      "date": "2027-01-09",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "局部多雲",
+      "temperatureC": 19,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "12:00",
+      "date": "2027-01-09",
+      "availableCourts": [
+        "網球場6",
+        "網球場7"
+      ],
+      "unavailableCourts": [
+        "網球場5"
+      ],
+      "total": 3,
+      "available": 2,
+      "weatherText": "局部多雲",
+      "temperatureC": 20.1,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "13:00",
+      "date": "2027-01-09",
+      "availableCourts": [
+        "網球場6"
+      ],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 1,
+      "weatherText": "局部多雲",
+      "temperatureC": 21,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "14:00",
+      "date": "2027-01-09",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "局部多雲",
+      "temperatureC": 21.3,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "15:00",
+      "date": "2027-01-09",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "局部多雲",
+      "temperatureC": 21,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "16:00",
+      "date": "2027-01-09",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "局部多雲",
+      "temperatureC": 20.1,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "17:00",
+      "date": "2027-01-09",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "局部多雲",
+      "temperatureC": 19,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "18:00",
+      "date": "2027-01-09",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "陰",
+      "temperatureC": 17.7,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "19:00",
+      "date": "2027-01-09",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "陰",
+      "temperatureC": 16.6,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "20:00",
+      "date": "2027-01-09",
+      "availableCourts": [],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場6",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 0,
+      "weatherText": "陰",
+      "temperatureC": 15.7,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    },
+    {
+      "time": "21:00",
+      "date": "2027-01-09",
+      "availableCourts": [
+        "網球場6"
+      ],
+      "unavailableCourts": [
+        "網球場5",
+        "網球場7"
+      ],
+      "total": 3,
+      "available": 1,
+      "weatherText": "陰",
+      "temperatureC": 15.4,
+      "precipitationMm": 0,
+      "wetScore": 0,
+      "isWetted": false
+    }
+  ]
+}
